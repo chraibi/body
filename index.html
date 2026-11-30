@@ -2507,14 +2507,40 @@
     // to fill in first (messageKey: before doing what) and brings the participant
     // to the first one still missing. pointerdownEvent is the press that asked:
     // it is cancelled, or the mousedown that follows it takes the focus back.
+    //
+    // The alert waits until the finger is lifted. Opened while it is still down,
+    // the alert swallows the lift, so a phone never learns the press ended: it
+    // keeps sending every later tap, wherever it lands (even on the ID field), to
+    // the element first pressed, which opens the alert again, and the page can't
+    // be used at all.
+    let identificationAlertPending = false;
     function requireIdentification(messageKey, pointerdownEvent) {
       const missing = missingIdentificationFields();
       if (!missing.length) return true;
       const message = () => t(messageKey, { fields: joinFieldNames(missing) });
       setStatus(() => `❌ ${message()}`);
-      alert(message());
       pointerdownEvent.preventDefault();
-      missing[0].input.focus();
+      if (identificationAlertPending) return false;
+      identificationAlertPending = true;
+      const { pointerId } = pointerdownEvent;
+      const onPressEnd = (event) => {
+        if (event.pointerId !== pointerId) return;
+        window.removeEventListener("pointerup", onPressEnd, true);
+        window.removeEventListener("pointercancel", onPressEnd, true);
+        // Let the browser finish with the press before the alert stops everything.
+        setTimeout(() => {
+          identificationAlertPending = false;
+          // A press that turned into a page scroll was scrolling past, not
+          // answering: the status line says it without stopping the participant.
+          if (event.type === "pointercancel") return;
+          alert(message());
+          const field = missing[0].input;
+          field.scrollIntoView({ block: "center" });
+          field.focus();
+        }, 0);
+      };
+      window.addEventListener("pointerup", onPressEnd, true);
+      window.addEventListener("pointercancel", onPressEnd, true);
       return false;
     }
 
