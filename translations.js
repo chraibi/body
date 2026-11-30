@@ -93,8 +93,8 @@ const TRANSLATIONS = {
     de: "Bitte schätzen Sie, wie groß der Abstand zu den nächststehenden Personen unmittelbar vor dem Stoß war?",
   },
   "question.comfort": {
-    en: "During this trial, I felt comfortable with the distance to the people in front of and behind me.",
-    de: "Während dieses Durchgangs habe ich mich mit dem Abstand zu den Personen vor und hinter mir wohlgefühlt.",
+    en: "During this trial, I felt comfortable with the distance to the people around me.",
+    de: "Während dieses Durchgangs habe ich mich mit dem Abstand zu den Personen um mich herum wohlgefühlt.",
   },
   "question.distance.short": {
     en: "Estimated distance from the closest people before the push",
