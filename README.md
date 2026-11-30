@@ -252,7 +252,7 @@ Each provides:
    - Name cannot be empty
 
 2. **Declare Contacts**
-   - Answer the two yes/no questions: "your body was touched by other participants" and "you touched other participants"
+   - Answer the two yes/no questions: "I was touched by another person" and "I myself touched another person"
    - On "Yes", that section shows its own figures: draw (or tap) the contact areas there
    - Each area drawn is first shown zoomed in ("Drawn contact area"): "Confirm" opens its rating questions, "Cancel" deletes it
    - Each section lists its own areas: edit their ratings, delete one, or clear them all

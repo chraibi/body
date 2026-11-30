@@ -89,52 +89,52 @@ const TRANSLATIONS = {
     de: "Zu diesem Versuch",
   },
   "question.distance": {
-    en: "Before the perturbation (\"push\"), what was the estimated distance between you and your first neighbour?",
-    de: "Wie groß war Ihrer Einschätzung nach vor der Störung („Stoß“) der Abstand zwischen Ihnen und der Person direkt neben Ihnen?",
+    en: "Please estimate how far you were from the people closest to you just before the push.",
+    de: "Bitte schätzen Sie, wie groß der Abstand zu den nächststehenden Personen unmittelbar vor dem Stoß war?",
   },
   "question.comfort": {
-    en: "During this trial, you felt comfortable with the distance you had with your neighbours.",
-    de: "Fühlten Sie sich mit dem Abstand zu den Personen neben Ihnen wohl?",
+    en: "During this trial, I felt comfortable with the distance to the people in front of and behind me.",
+    de: "Während dieses Durchgangs habe ich mich mit dem Abstand zu den Personen vor und hinter mir wohlgefühlt.",
   },
   "question.distance.short": {
-    en: "Estimated distance from your first neighbour before the push",
-    de: "Geschätzter Abstand zur Person direkt neben Ihnen vor dem Stoß",
+    en: "Estimated distance from the closest people before the push",
+    de: "Geschätzter Abstand zu den nächststehenden Personen vor dem Stoß",
   },
   "question.comfort.short": {
     en: "Comfort with that distance",
     de: "Wohlbefinden mit diesem Abstand",
   },
   "question.discomfort": {
-    en: "During this trial, you felt awkward/uncomfortable.",
-    de: "Während dieses Versuchs fühlten Sie sich verlegen/unwohl.",
+    en: "During this trial, I found the situation uncomfortable.",
+    de: "Während dieses Durchgangs war mir die Situation unangenehm.",
   },
   "question.fun": {
-    en: "During this trial, you had fun.",
-    de: "Während dieses Versuchs hatten Sie Spaß.",
+    en: "During this trial, I had fun.",
+    de: "Während dieses Durchgangs hatte ich Spaß.",
   },
   "question.unfairness": {
-    en: "During this trial, you felt like the situation was unfair.",
-    de: "Während dieses Versuchs empfanden Sie die Situation als unfair.",
+    en: "During this trial, I felt my position was unfair compared to the other participants.",
+    de: "Während dieses Durchgangs habe ich meine Position im Vergleich zu den anderen Teilnehmenden als unfair empfunden.",
   },
   "question.awareness": {
-    en: "During this trial, you felt always aware of potential bodily contacts with other participants.",
-    de: "Während dieses Versuchs fühlten Sie sich möglicher Körperkontakte mit anderen Teilnehmenden stets bewusst.",
+    en: "During this trial, I was very attentive to the bodily contact I could have with the other participants.",
+    de: "Während dieses Durchgangs habe ich sehr darauf geachtet, welchen körperlichen Kontakt ich mit den anderen Teilnehmenden haben könnte.",
   },
   "question.discomfort.short": {
-    en: "Awkwardness/discomfort",
-    de: "Verlegenheit/Unwohlsein",
+    en: "Discomfort with the situation",
+    de: "Unbehagen in der Situation",
   },
   "question.fun.short": {
     en: "Fun during the trial",
-    de: "Spaß während des Versuchs",
+    de: "Spaß während des Durchgangs",
   },
   "question.unfairness.short": {
-    en: "Unfairness of the situation",
-    de: "Unfairness der Situation",
+    en: "Unfairness of your position",
+    de: "Unfairness der eigenen Position",
   },
   "question.awareness.short": {
-    en: "Awareness of bodily contacts",
-    de: "Bewusstsein für Körperkontakte",
+    en: "Attention to possible bodily contact",
+    de: "Aufmerksamkeit für möglichen Körperkontakt",
   },
 
   // ---- Marking ----
@@ -156,13 +156,13 @@ const TRANSLATIONS = {
     de: "Kontakte von anderen",
   },
   "contact.touched_by.question": {
-    en: "During this trial, your body was touched by other participants.",
-    de: "Während dieses Versuchs wurde Ihr Körper von anderen Teilnehmenden berührt.",
+    en: "During this trial, I was touched by another person.",
+    de: "Während des Durchgangs wurde ich von einer anderen Person berührt.",
   },
   // Shown above the figures once the question is answered "Yes".
   "contact.touched_by.instruction": {
-    en: "Draw, on the outlines, the area of <strong>your body</strong> where you felt contact from other participants.<br>(You can also tap to create a small area)",
-    de: "Zeichnen Sie auf den Figuren den Bereich <strong>Ihres Körpers</strong> ein, an dem Sie einen Kontakt von anderen Teilnehmenden gespürt haben.<br>(Sie können auch tippen, um einen kleinen Bereich zu erstellen)",
+    en: "Draw, on the outlines, the areas of <strong>your body</strong> that were touched by other participants.<br>(You can also tap to create a small area)",
+    de: "Zeichnen Sie auf den Figuren die Bereiche <strong>Ihres Körpers</strong> ein, die von anderen Teilnehmenden berührt wurden.<br>(Sie können auch tippen, um einen kleinen Bereich zu erstellen)",
   },
   // Section about the parts of the participant's body that touched others.
   "contact.touched.heading": {
@@ -170,12 +170,12 @@ const TRANSLATIONS = {
     de: "Kontakte zu anderen",
   },
   "contact.touched.question": {
-    en: "During this trial, you touched other participants.",
-    de: "Während dieses Versuchs haben Sie andere Teilnehmende berührt.",
+    en: "During this trial, I myself touched another person.",
+    de: "Während dieses Durchgangs habe ich selbst eine andere Person berührt.",
   },
   "contact.touched.instruction": {
-    en: "Draw, on the outlines, the area of <strong>your body</strong> which made contact with other participants.<br>(You can also tap to create a small area)",
-    de: "Zeichnen Sie auf den Figuren den Bereich <strong>Ihres Körpers</strong> ein, der andere Teilnehmende berührt hat.<br>(Sie können auch tippen, um einen kleinen Bereich zu erstellen)",
+    en: "Draw, on the outlines, the areas of <strong>your body</strong> with which you touched other participants.<br>(You can also tap to create a small area)",
+    de: "Zeichnen Sie auf den Figuren die Bereiche <strong>Ihres Körpers</strong> ein, mit denen Sie andere Teilnehmende berührt haben.<br>(Sie können auch tippen, um einen kleinen Bereich zu erstellen)",
   },
   // Asked when "No" is chosen after areas were drawn in that section.
   "contact.confirmNo": {
