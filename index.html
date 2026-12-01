@@ -4,7 +4,15 @@
   <meta charset="UTF-8" />
   <title>Physical Interaction Body Map</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Light theme only: "only light" stops browsers (Chrome's auto dark theme,
+       Android WebViews, in-app browsers) from darkening the page when the
+       phone is in dark mode, so every participant sees the same colours. -->
+  <meta name="color-scheme" content="only light" />
   <style>
+    :root {
+      color-scheme: only light;
+    }
+
     *, *::before, *::after {
       box-sizing: border-box;
     }
